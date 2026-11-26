@@ -1,0 +1,6 @@
+openai==2.35.1
+python-dotenv==1.2.2
+fastapi==0.136.1
+uvicorn==0.41.0
+pydantic==2.13.4
+Pillow==12.1.1

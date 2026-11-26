@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.DS_Store
+npm-debug.log*
+backend/.env
+backend/.venv
+__pycache__
+*.pyc
+.build-venv
+build
+release
+test-results
